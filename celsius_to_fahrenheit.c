@@ -15,24 +15,13 @@
 int main()
 {
     float celsius = 0.0, fahrenheit = 0.0;
-
+    
     printf("Please enter Celsius:\n");
-    scanf("%f,%f", celsius,fahrenheit);
+    scanf("%f", &celsius);
 
-    // ===================================
-    // Input
-    // ===================================
-    // 請輸出 "Please enter Celsius: " 並讀取攝氏溫度
+fahrenheit = celsius * 9 / 5 + 32;
 
-    // ===================================
-    // Calculation
-    // ===================================
-    fahrenheit = celsius * 9 / 5 + 32;
-    printf("The Fahrenheit is: %f\n");
-    // ===================================
-    // Output
-    // ===================================
-    // 請輸出華氏溫度結果
-
+    printf("The Fahrenheit is: %f\n", fahrenheit);
+   
     return 0;
 }
